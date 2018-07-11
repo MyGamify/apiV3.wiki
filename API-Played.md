@@ -27,7 +27,7 @@ Données attendues au format json:
 		"country": "pays du participant",
 		"no_card": "12345678",
 		"number_sms": "nombre de sms si participation sms",
-		"calling_duration": "durée de l'appel en seconde si participation audio",
+		"calling_duration": "durée de l'appel en millisecondes si participation audio",
         	"generic_data": "champ permettant l'ajout d'informations spécifiques à des jeux",
         	"generic_data_bis": "champ permettant l'ajout d'informations spécifiques à des jeux",
 		"optin": 1
