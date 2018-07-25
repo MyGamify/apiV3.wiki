@@ -79,3 +79,6 @@ Données attendues au format json:
 	[ ... ]
 }
 ````
+## Lots multiples 
+
+Si la participation est **gagnante avec plusieurs lots**, il faudra envoyer dans le champ gift les données sous le format JSON suivant : **"gift": [ id1, id2, ..., idx ]** au lieu de l'habituel "gift": "id".
