@@ -85,6 +85,6 @@ Si la participation est **gagnante avec plusieurs lots**, il faudra envoyer dans
 
 ## Format téléphone
 
-33[9 chiffres]
-33[4 chiffres]
-#[X alphanumériques] pour les numéros SMS anonymisés.
+* 33[9 chiffres]
+* 33[4 chiffres]
+* #[X alphanumériques] pour les numéros SMS anonymisés.
