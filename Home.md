@@ -1,7 +1,7 @@
 # API Http principe général
-* [API Gift](https://github.com/MyGamify/api/wiki/API-Gift) 
-* [API Played](https://github.com/MyGamify/api/wiki/API-Played)
-* [API Stats](https://github.com/MyGamify/api/wiki/API-Stats)
+* [API Gift](https://github.com/MyGamify/apiV3/wiki/API-Gift) 
+* [API Played](https://github.com/MyGamify/apiV3/wiki/API-Played)
+* [API Stats](https://github.com/MyGamify/apiV3/wiki/API-Stats)
 
 ## Informations sur l'authentification
 
