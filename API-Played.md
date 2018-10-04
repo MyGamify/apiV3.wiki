@@ -30,7 +30,9 @@ Données attendues au format json:
 		"calling_duration": "durée de l'appel en millisecondes si participation audio",
         	"generic_data": "champ permettant l'ajout d'informations spécifiques à des jeux",
         	"generic_data_bis": "champ permettant l'ajout d'informations spécifiques à des jeux",
-		"optin": 1
+		"optin": 1,
+		"birth_date": "2000-03-27 date de naissance au format YYYY-MM-DD",
+		"status": "statut de la participation int (obligatoire)"
 	},
 	"1":{
 		"key": "identifiant unique de la donnée",
@@ -52,7 +54,9 @@ Données attendues au format json:
 		"calling_duration": "durée de l'appel en seconde si participation audio",
         	"generic_data": "champ permettant l'ajout d'informations spécifiques à des jeux",
         	"generic_data_bis": "champ permettant l'ajout d'informations spécifiques à des jeux",
-		"optin": 0
+		"optin": 0,
+		"birth_date": "2000-03-27 date de naissance au format YYYY-MM-DD",
+		"status": "statut de la participation int (obligatoire)"
 	},
 	"2":{
 		"key": "identifiant unique de la donnée",
@@ -74,7 +78,9 @@ Données attendues au format json:
 		"calling_duration": "durée de l'appel en seconde si participation audio",
         	"generic_data": "champ permettant l'ajout d'informations spécifiques à des jeux",
         	"generic_data_bis": "champ permettant l'ajout d'informations spécifiques à des jeux",
-		"optin": 0
+		"optin": 0,
+		"birth_date": "2000-03-27 date de naissance au format YYYY-MM-DD",
+		"status": "statut de la participation int (obligatoire)"
 	},
 	[ ... ]
 }
