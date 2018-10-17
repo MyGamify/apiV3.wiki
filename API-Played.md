@@ -32,7 +32,7 @@ Données attendues au format json:
         	"generic_data_bis": "champ permettant l'ajout d'informations spécifiques à des jeux",
 		"optin": 1,
 		"birth_date": "2000-03-27 date de naissance au format YYYY-MM-DD",
-		"status": "statut de la participation int (obligatoire)"
+		"status": "statut de la participation int"
 	},
 	"1":{
 		"key": "identifiant unique de la donnée",
@@ -56,7 +56,7 @@ Données attendues au format json:
         	"generic_data_bis": "champ permettant l'ajout d'informations spécifiques à des jeux",
 		"optin": 0,
 		"birth_date": "2000-03-27 date de naissance au format YYYY-MM-DD",
-		"status": "statut de la participation int (obligatoire)"
+		"status": "statut de la participation int"
 	},
 	"2":{
 		"key": "identifiant unique de la donnée",
@@ -80,7 +80,7 @@ Données attendues au format json:
         	"generic_data_bis": "champ permettant l'ajout d'informations spécifiques à des jeux",
 		"optin": 0,
 		"birth_date": "2000-03-27 date de naissance au format YYYY-MM-DD",
-		"status": "statut de la participation int (obligatoire)"
+		"status": "statut de la participation int"
 	},
 	[ ... ]
 }
